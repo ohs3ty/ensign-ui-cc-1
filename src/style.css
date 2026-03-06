@@ -1,0 +1,55 @@
+:root {
+  /* Do not change it! */
+  --color-slate-50: #F8FAFC;
+  --color-slate-900: #0F172A;
+}
+
+body {
+  /* Do not change it! */
+  color: var(--color-slate-50);
+  background: var(--color-slate-900);
+  font-family: "Inter", serif;
+  font-optical-sizing: auto;
+  padding: 20px;
+}
+
+main {
+  /* Do not change it! */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* -------------------------------------------
+ * Update each Ruleset bellow 👇
+ -------------------------------------------- */
+
+/* Default state */
+.button {
+
+}
+
+/* Hover state */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/:hover */
+.button:hover {
+
+}
+
+/* Active state */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/:active */
+.button:active {
+
+}
+
+/* Focus state */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible */
+.button:focus-visible {
+
+}
+
+/* Disabled state */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/:disabled */
+.button:disabled {
+
+}

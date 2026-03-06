@@ -1,0 +1,32 @@
+{
+  "name": "Node.js",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "waitFor": "onCreateCommand",
+  "updateContentCommand": "npm install",
+  "onCreateCommand": "sh .devcontainer/on-create.sh",
+  "postCreateCommand": "",
+  "postAttachCommand": {},
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Application",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "editorconfig.editorconfig",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "github.copilot",
+        "github.copilot-chat",
+        "ms-playwright.playwright"
+      ]
+    }
+  }
+}

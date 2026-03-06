@@ -1,0 +1,54 @@
+{
+  "tests": [
+    {
+      "name": "Check Default State",
+      "setup": "",
+      "run": "CI=true npx playwright test -g 'Default State'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Hover State",
+      "setup": "",
+      "run": "CI=true npx playwright test -g 'Hover State'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Active State",
+      "setup": "",
+      "run": "CI=true npx playwright test -g 'Active State'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Focus State",
+      "setup": "",
+      "run": "CI=true npx playwright test -g 'Focus State'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Disabled State",
+      "setup": "",
+      "run": "CI=true npx playwright test -g 'Disabled State'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
